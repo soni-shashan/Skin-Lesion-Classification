@@ -24,7 +24,7 @@ from torchvision.models import efficientnet_b4, swin_b
 # Page config — must be first Streamlit call
 # ─────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Skin Cancer Classifier",
+    page_title="Skin Lesion Classifier",
     page_icon="🔬",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -65,10 +65,10 @@ CLASS_DESC = {
 # Model weights — update these Google Drive IDs to your actual uploaded checkpoints
 # Each ID is from: drive.google.com/file/d/{FILE_ID}/view
 GDRIVE_IDS = {
-    "swin_focal": "YOUR_SWIN_FOCAL_FILE_ID",   # swin_b_focal_best.pth (~330MB)
-    "swin_ce":    "YOUR_SWIN_CE_FILE_ID",       # swin_b_ham10000_best.pth
-    "effb4_focal":"YOUR_EFFB4_FOCAL_FILE_ID",   # effb4_ham10000_focal_best.pth
-    "effb4_v5":   "YOUR_EFFB4_V5_FILE_ID",      # effb4_ham10000_v5_best.pth
+    "swin_focal": "1O-so1atjpR9tSYP4wr8oFvb7kVGadd0U",   # swin_b_focal_best.pth (~330MB)
+    "swin_ce":    "1MUPKSBDe8dF8ojXQgsuHHXCZPrghke7I",       # swin_b_ham10000_best.pth
+    "effb4_focal":"1KWvDLj_Cnb4LEpQESzHyjNOxdVtDn-FG" # effb4_ham10000_focal_best.pth
+    "effb4_v5":   "1rg-0dQuiCNtY-vsWBi4PZPwJRpq861Ei",      # effb4_ham10000_v5_best.pth
 }
 CKPT_DIR = Path("checkpoints")
 CKPT_DIR.mkdir(exist_ok=True)

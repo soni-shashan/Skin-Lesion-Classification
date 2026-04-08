@@ -1,4 +1,4 @@
-# 🔬 Skin Cancer Classification — HAM10000
+# 🔬 Skin Lesion Classification — HAM10000
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 **7-class dermoscopy image classification using a 4-model ensemble**  
 EfficientNet-B4 × Swin Transformer · HAM10000 · AUC 0.9865
 
-[🚀 Live Demo](https://your-app.streamlit.app) · [📓 Kaggle Notebook](https://www.kaggle.com/code/shashanlumbhani/skin-cancer) · [📊 Dataset](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
+[🚀 Live Demo](http://skin-lesion-finder.streamlit.app/) · [📓 Kaggle Notebook](https://www.kaggle.com/code/shashanlumbhani/skin-cancer) · [📊 Dataset](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
 
 </div>
 
@@ -175,7 +175,7 @@ Mel recall:  CE = 46%  →  Focal = 72%  (+26%)
 
 ## Live Demo
 
-🚀 **[Open Live Demo](https://your-app.streamlit.app)**
+🚀 **[Open Live Demo](http://skin-lesion-finder.streamlit.app/)**
 
 Upload any dermoscopy image to get:
 - Predicted lesion class + risk level
@@ -198,13 +198,12 @@ skin-cancer-classification/
 │       └── config.toml
 │
 ├── notebooks/                    # Kaggle notebooks (public)
-│   └── skin-cancer-ham10000.ipynb
+│   └── README.md
 │
 ├── assets/                       # README images
 │   ├── demo_screenshot.png
 │   ├── results_table.png
 │   ├── gradcam_samples.png
-│   └── architecture.png
 │
 ├── .gitignore
 ├── LICENSE
@@ -221,8 +220,8 @@ skin-cancer-classification/
 ### Run demo locally
 
 ```bash
-git clone https://github.com/soni-shashan/skin-cancer-classification
-cd skin-cancer-classification/app
+git clone https://github.com/soni-shashan/Skin-Lesion-Classification.git
+cd Skin-Lesion-Classification/app
 
 pip install -r requirements.txt
 
