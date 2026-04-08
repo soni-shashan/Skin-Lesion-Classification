@@ -1,0 +1,60 @@
+# ─── Model checkpoints (too large for Git — use Git LFS or GDrive) ───
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# ─── Training source code (private) ───
+training/
+src/
+scripts/
+*.py.bak
+
+# ─── Data ───
+data/
+datasets/
+*.csv
+*.npy
+*.npz
+HAM10000*/
+ISIC*/
+
+# ─── Jupyter / Kaggle ───
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.ipynb           # add notebooks explicitly if you want them public
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+env/
+.env
+.venv/
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Streamlit ───
+.streamlit/secrets.toml
+
+# ─── Results / outputs (keep locally, not on GitHub) ───
+gradcam/
+isic_validation/
+results/
+logs/
+wandb/
