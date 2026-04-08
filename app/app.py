@@ -370,7 +370,7 @@ col_img, col_result = st.columns([1, 1.6], gap="large")
 
 with col_img:
     st.markdown("#### Input image")
-    st.image(pil_img, use_container_width=True)
+    st.image(pil_img,  width="stretch")
 
     if show_gradcam:
         with st.spinner("Generating Grad-CAM..."):
@@ -379,7 +379,7 @@ with col_img:
                 pil_img, swin_focal_model, swin_tf,
                 swin_size, pred_idx, "swin")
         st.markdown("#### Grad-CAM (Swin-B focal)")
-        st.image(overlay, use_container_width=True,
+        st.image(overlay,  width="stretch",
                  caption="Red = model attention area")
 
 with col_result:
