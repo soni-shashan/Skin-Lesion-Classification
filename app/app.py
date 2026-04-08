@@ -67,7 +67,7 @@ CLASS_DESC = {
 GDRIVE_IDS = {
     "swin_focal": "1O-so1atjpR9tSYP4wr8oFvb7kVGadd0U",   # swin_b_focal_best.pth (~330MB)
     "swin_ce":    "1MUPKSBDe8dF8ojXQgsuHHXCZPrghke7I",       # swin_b_ham10000_best.pth
-    "effb4_focal":"1KWvDLj_Cnb4LEpQESzHyjNOxdVtDn-FG" # effb4_ham10000_focal_best.pth
+    "effb4_focal":"1KWvDLj_Cnb4LEpQESzHyjNOxdVtDn-FG", # effb4_ham10000_focal_best.pth
     "effb4_v5":   "1rg-0dQuiCNtY-vsWBi4PZPwJRpq861Ei",      # effb4_ham10000_v5_best.pth
 }
 CKPT_DIR = Path("checkpoints")
