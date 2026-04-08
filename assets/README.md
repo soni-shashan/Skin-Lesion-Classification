@@ -2,11 +2,11 @@
 
 
 ### Demo
-![Demo](assets/demo_screenshot.png)
+![Demo](./demo_screenshot.png)
 
 ### Grad-CAM heatmap figure
-![GradCAM](assets/gradcam_samples.png)
+![GradCAM](./gradcam_samples.png)
 
 ### Final Result Table
-![Result](assets/results_table.png)
+![Result](./results_table.png)
 
